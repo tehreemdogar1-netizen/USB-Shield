@@ -12,7 +12,7 @@ EVIDENCE_DIR = os.path.join(BASE_DIR, "evidence")
 LOG_FILE = os.path.join(BASE_DIR, "usb_events.csv")
 
 DEFAULTS = {
-    "whitelist": ["88759307"],      # serial numbers of allowed USB drives
+    "whitelist": [],                # add your allowed USB serials here
     "auto_block": True,             # remove unauthorized devices
     "capture_screenshot": True,     # save screenshot on breach
     "play_sound": True,             # beep on breach
