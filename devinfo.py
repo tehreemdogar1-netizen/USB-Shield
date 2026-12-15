@@ -29,7 +29,7 @@ def fmt_size(n):
 
 
 def extract_serial(device_id):
-    """USBSTOR\\DISK&VEN_X&PROD_Y&REV_1\\88759307&0  ->  88759307"""
+   """USBSTOR\\DISK&VEN_X&PROD_Y&REV_1\\12345678&0  ->  12345678"""
     last = device_id.split("\\")[-1]
     return last.split("&")[0]
 
