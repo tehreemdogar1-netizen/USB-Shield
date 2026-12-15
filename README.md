@@ -91,8 +91,8 @@ Score is capped at 100. **LOW** < 30, **MEDIUM** 30-59, **HIGH** 60+.
 
 ## Author
 **Tehreem Fatima**
-Roll No: [YOUR ROLL NO]
+Roll No: [CSEC231102067]
 GitHub: https://github.com/YOUR-USERNAME
-LinkedIn: [YOUR LINKEDIN LINK]
+LinkedIn: [https://lnkd.in/p/dgfDFY2r]
 
 *Signature: Tehreem Fatima*
